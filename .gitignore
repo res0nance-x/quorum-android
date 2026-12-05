@@ -1,0 +1,36 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local configuration
+local.properties
+
+# Kotlin & Native
+.kotlin/
+.cxx/
+.externalNativeBuild/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Captured photos & generated test patterns
+captures/
+real_captures/
+test_patterns/
+
+# Logs & OS
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
